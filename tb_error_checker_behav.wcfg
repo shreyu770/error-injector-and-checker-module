@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_error_checker_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_error_checker" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="50.001 ns"></ZoomEndTime>
+      <Cursor1Time time="50.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="246"></NameColumnWidth>
+      <ValueColumnWidth column_width="113"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="18" />
+   <wvobject fp_name="/tb_error_checker/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_error_checker/rst_n" type="logic">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_error_checker/data_in" type="array">
+      <obj_property name="ElementShortName">data_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">data_in[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_error_checker/enable_one" type="logic">
+      <obj_property name="ElementShortName">enable_one</obj_property>
+      <obj_property name="ObjectShortName">enable_one</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_error_checker/one_bit_data" type="array">
+      <obj_property name="ElementShortName">one_bit_data[15:0]</obj_property>
+      <obj_property name="ObjectShortName">one_bit_data[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_error_checker/one_bit_mask" type="array">
+      <obj_property name="ElementShortName">one_bit_mask[15:0]</obj_property>
+      <obj_property name="ObjectShortName">one_bit_mask[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_error_checker/enable_random" type="logic">
+      <obj_property name="ElementShortName">enable_random</obj_property>
+      <obj_property name="ObjectShortName">enable_random</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_error_checker/random_data" type="array">
+      <obj_property name="ElementShortName">random_data[15:0]</obj_property>
+      <obj_property name="ObjectShortName">random_data[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_error_checker/random_mask" type="array">
+      <obj_property name="ElementShortName">random_mask[15:0]</obj_property>
+      <obj_property name="ObjectShortName">random_mask[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_error_checker/parity_error_one" type="logic">
+      <obj_property name="ElementShortName">parity_error_one</obj_property>
+      <obj_property name="ObjectShortName">parity_error_one</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_error_checker/parity_error_random" type="logic">
+      <obj_property name="ElementShortName">parity_error_random</obj_property>
+      <obj_property name="ObjectShortName">parity_error_random</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_error_checker/crc_generated" type="array">
+      <obj_property name="ElementShortName">crc_generated[15:0]</obj_property>
+      <obj_property name="ObjectShortName">crc_generated[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_error_checker/crc_one" type="array">
+      <obj_property name="ElementShortName">crc_one[15:0]</obj_property>
+      <obj_property name="ObjectShortName">crc_one[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_error_checker/crc_random" type="array">
+      <obj_property name="ElementShortName">crc_random[15:0]</obj_property>
+      <obj_property name="ObjectShortName">crc_random[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_error_checker/crc_no_error" type="array">
+      <obj_property name="ElementShortName">crc_no_error[15:0]</obj_property>
+      <obj_property name="ObjectShortName">crc_no_error[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_error_checker/crc_error_one" type="logic">
+      <obj_property name="ElementShortName">crc_error_one</obj_property>
+      <obj_property name="ObjectShortName">crc_error_one</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_error_checker/crc_error_random" type="logic">
+      <obj_property name="ElementShortName">crc_error_random</obj_property>
+      <obj_property name="ObjectShortName">crc_error_random</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_error_checker/crc_error_no_error" type="logic">
+      <obj_property name="ElementShortName">crc_error_no_error</obj_property>
+      <obj_property name="ObjectShortName">crc_error_no_error</obj_property>
+   </wvobject>
+</wave_config>
